@@ -1,0 +1,52 @@
+Subarray Sum Equals K
+
+Platform: LeetCode
+
+Problem Number: 560
+
+Language: Java
+
+Topic: Array, Prefix Sum, HashMap
+
+Problem Description
+
+Given an array of integers "nums" and an integer "k", find the total number of continuous subarrays whose sum is equal to "k".
+
+Approach
+
+I used Prefix Sum and HashMap to solve this problem efficiently.
+
+1. Initialize a variable "sum" to keep track of the prefix sum.
+2. Create a HashMap to store prefix sums and their frequencies.
+3. Initially, store "0" with frequency "1" in the HashMap.
+4. Traverse the array and calculate the running sum.
+5. Check whether "sum - k" exists in the HashMap.
+6. If it exists, add its frequency to the answer.
+7. Update the frequency of the current prefix sum in the HashMap.
+
+Example
+
+Input:
+
+nums = [1, 1, 1]
+k = 2
+
+Output:
+
+2
+
+Explanation:
+
+There are two continuous subarrays whose sum equals 2:
+
+- "[1, 1]" (indices 0 to 1)
+- "[1, 1]" (indices 1 to 2)
+
+Complexity Analysis
+
+- Time Complexity: O(n)
+- Space Complexity: O(n)
+
+Key Learning
+
+Learned how to use Prefix Sum with HashMap to count continuous subarrays efficiently.
