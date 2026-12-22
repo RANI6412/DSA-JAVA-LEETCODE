@@ -1,0 +1,36 @@
+class Solution {
+    List<List<Integer>> list = new ArrayList<>();
+
+    public List<List<Integer>> combinationSum(int[] candidates, int target) {
+        List<Integer> li = new ArrayList<>();
+        helper(candidates, target, li, 0);
+        return list;
+    }
+
+    void helper(int[] candidates, int target, List<Integer> li, int index) {
+
+        int sum = 0;
+        for (int x : li) {
+            sum += x;
+        }
+
+        if (sum == target) {
+            list.add(new ArrayList<>(li));
+            return;
+        }
+
+        if (sum > target || index >= candidates.length) {
+            return;
+        }
+
+        // Include
+        li.add(candidates[index]);
+        helper(candidates, target, li, index);
+
+        // Backtrack
+        li.remove(li.size() - 1);
+
+        // Exclude
+        helper(candidates, target, li, index + 1);
+    }
+}
