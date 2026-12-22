@@ -1,0 +1,27 @@
+# LeetCode 39: Combination Sum
+
+## Problem
+Given an array of distinct integers and a target value, find all unique combinations whose sum equals the target. Each number can be used multiple times.
+
+## Approach: Backtracking
+
+- Use recursion to explore possible combinations.
+- Use the include and exclude approach.
+- **Include:** Add the current element and recursively call using the same index because the element can be reused.
+- **Exclude:** Remove the last added element and move to the next index.
+- Calculate the sum of the current combination.
+- If the sum equals the target, add a copy of the combination to the result.
+- If the sum exceeds the target, stop exploring that path.
+
+## Concepts Used
+- Recursion
+- Backtracking
+- Include and Exclude
+- ArrayList
+- Array Traversal
+
+## Time Complexity
+O(N × 2^(T/M)) approximately, where T is the target and M is the smallest candidate.
+
+## Space Complexity
+O(T/M) auxiliary space for recursion and the current combination, excluding the output.
