@@ -1,0 +1,26 @@
+# LeetCode 47: Permutations II
+
+## Problem
+Given an array of integers `nums` that may contain duplicates, return all possible unique permutations.
+
+## Approach: Backtracking
+
+- Sort the array to bring duplicate elements together.
+- Use a `visited[]` array to track the elements already used.
+- Use a recursive helper function to generate permutations.
+- Add an element only if its index has not been visited.
+- Skip duplicate elements using a condition to avoid generating repeated permutations.
+- Backtrack by removing the last element and marking its index as unvisited.
+
+## Concepts Used
+- Backtracking
+- Recursion
+- Arrays
+- Visited Array
+- Duplicate Handling
+
+## Time Complexity
+O(N × N!)
+
+## Space Complexity
+O(N) auxiliary space, excluding the output list and recursion storage.
